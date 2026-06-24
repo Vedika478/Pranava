@@ -1,0 +1,66 @@
+{
+  "aqi": {
+    "good": "अच्छी",
+    "moderate": "मध्यम",
+    "poor": "खराब",
+    "unhealthy": "अस्वस्थ",
+    "severe": "गंभीर",
+    "hazardous": "खतरनाक"
+  },
+  "home": {
+    "hero_question": "दिल्ली की हवा अभी कैसी है?",
+    "updated": "{{minutes}} मिनट पहले अपडेट",
+    "wear_mask": "बाहर मास्क पहनें",
+    "plan_commute": "यात्रा की योजना बनाएं",
+    "safe_outing": "बाहर जाने का सबसे अच्छा समय",
+    "share_air": "आज की हवा शेयर करें",
+    "air_right_now": "दिल्ली की हवा अभी",
+    "last_update": "आखिरी अपडेट",
+    "traffic_near_you": "आसपास का ट्रैफिक",
+    "simple_live_status": "साधारण लाइव स्थिति",
+    "update_status": "अपडेट स्थिति",
+    "latest_city_feed": "नवीनतम शहर फीड",
+    "monitoring_intersections": "दिल्ली भर में {{count}} चौराहों की निगरानी।"
+  },
+  "alerts": {
+    "title": "आज का वायु गुणवत्ता पूर्वानुमान",
+    "avoid_if_asthma": "अस्थमा हो तो इन इलाकों से बचें",
+    "health_tip": "स्वास्थ्य सुझाव"
+  },
+  "commute": {
+    "where_going": "आप कहाँ जा रहे हैं?",
+    "from": "से",
+    "to": "तक",
+    "mode_car": "कार",
+    "mode_bike": "बाइक",
+    "mode_bus": "बस",
+    "mode_metro": "मेट्रो",
+    "mode_auto": "ऑटो"
+  },
+  "nav": {
+    "home": "होम",
+    "map": "नक्शा",
+    "commute": "यात्रा",
+    "alerts": "अलर्ट",
+    "dashboard": "डैशबोर्ड",
+    "intersections": "चौराहे",
+    "carbon": "कार्बन/ईएसजी",
+    "signals": "सिग्नल"
+  },
+  "traffic": {
+    "light": "हल्का",
+    "moderate": "मध्यम",
+    "heavy": "भारी",
+    "standstill": "खड़ा",
+    "road_normal": "सड़क पर आवाजाही सामान्य है।",
+    "delay_text": "{{name}} अभी {{level}} है — {{minutes}} मिनट की देरी की उम्मीद करें"
+  },
+  "general": {
+    "just_now": "अभी-अभी",
+    "min_ago": "{{count}} मिनट पहले",
+    "hours_ago": "{{count}} घंटे पहले",
+    "hours_ago_plural": "{{count}} घंटे पहले",
+    "days_ago": "{{count}} दिन पहले",
+    "days_ago_plural": "{{count}} दिन पहले"
+  }
+}

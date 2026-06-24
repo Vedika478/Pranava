@@ -1,0 +1,66 @@
+{
+  "aqi": {
+    "good": "Good",
+    "moderate": "Moderate",
+    "poor": "Poor",
+    "unhealthy": "Unhealthy",
+    "severe": "Severe",
+    "hazardous": "Hazardous"
+  },
+  "home": {
+    "hero_question": "How's Delhi's air right now?",
+    "updated": "Updated {{minutes}} min ago",
+    "wear_mask": "Wear a mask outdoors",
+    "plan_commute": "Plan my commute",
+    "safe_outing": "Best time to go outside",
+    "share_air": "Share today's air",
+    "air_right_now": "Delhi Air Right Now",
+    "last_update": "Last update",
+    "traffic_near_you": "Traffic Near You",
+    "simple_live_status": "Simple live status",
+    "update_status": "Update Status",
+    "latest_city_feed": "Latest city feed",
+    "monitoring_intersections": "Monitoring {{count}} intersections across Delhi."
+  },
+  "alerts": {
+    "title": "Today's air forecast",
+    "avoid_if_asthma": "Avoid these areas if you have asthma",
+    "health_tip": "Health tip"
+  },
+  "commute": {
+    "where_going": "Where are you going?",
+    "from": "From",
+    "to": "To",
+    "mode_car": "Car",
+    "mode_bike": "Bike",
+    "mode_bus": "Bus",
+    "mode_metro": "Metro",
+    "mode_auto": "Auto"
+  },
+  "nav": {
+    "home": "Home",
+    "map": "Map",
+    "commute": "Commute",
+    "alerts": "Alerts",
+    "dashboard": "Dashboard",
+    "intersections": "Intersections",
+    "carbon": "Carbon/ESG",
+    "signals": "Signals"
+  },
+  "traffic": {
+    "light": "Light",
+    "moderate": "Moderate",
+    "heavy": "Heavy",
+    "standstill": "Standstill",
+    "road_normal": "Road movement is normal right now.",
+    "delay_text": "{{name}} is {{level}} right now — expect {{minutes}} min delay"
+  },
+  "general": {
+    "just_now": "Just now",
+    "min_ago": "{{count}} min ago",
+    "hours_ago": "{{count}} hour ago",
+    "hours_ago_plural": "{{count}} hours ago",
+    "days_ago": "{{count}} day ago",
+    "days_ago_plural": "{{count}} days ago"
+  }
+}
